@@ -1,73 +1,73 @@
-﻿읽는 순서,순위,점수,제목,저자·연도,연도,게재처,게재처 지표,바꾼 겹,하위 단계,바꾼 것,평가 방식,주제,링크
-1,1순위,8,Hybrid LLM-Embedded Dialogue for Learner Reflection,Sharma 외 2026,2026,CHI,ICORE A*,System Prompt,,이론 기반 규칙 대화 틀 안에 LLM을 넣어 성찰 심화 시점 결정,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2602.20486
-2,1순위,8,Designing Cognitive Friction with Concept Suppression,HCI 저널 2026,2026,Human-Computer Interaction,JCR Q1 · IF 5.8,Training,edit,가중치 수준 개념 억제(unlearning)로 사용자가 개념을 스스로 만들게 함,사람이 써 보고 평가,직결,https://doi.org/10.1080/07370024.2026.2708617
-3,1순위,8,Design Friction for Writing with AI Chatbots,UIST 2026,2026,UIST,ICORE A*,Interface,ui,"입력 비례 출력, 단계적 공개, 문장 수 제한 세 가지 턴 단위 프릭션",사람이 써 보고 평가,직결,https://doi.org/10.1145/3830397.3841823
-4,1순위,8,ExploreSelf,Song 외 2025,2025,CHI,ICORE A*,System Prompt · Interface,,적응형 성찰 질문과 사용자 주도 탐색 화면,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3713883
-5,1순위,8,"ExtendAI (AI, Help Me Think)",Reicherts 외 2025,2025,CHI,ICORE A*,Interface,,사용자가 먼저 쓴 계획 안에 AI 피드백을 넣음,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3713295
-6,1순위,8,To Rely or Not to Rely?,CHI 2025,2025,CHI,ICORE A*,Interface · System Prompt,,사용자가 먼저 독립 답을 낸 뒤 LLM 답과 의존 개입 3종 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714097
-7,1순위,8,Fostering Appropriate Reliance on LLMs,Kim 외 2025,2025,CHI,ICORE A*,Interface,,설명·출처·불일치 표시를 바꿈,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714020
-8,1순위,8,Counter-Arguments in Discussion Summaries,IPM 2025,2025,Information Processing & Management,SSCI Q1 · IF 8.1,Interface · System Prompt,,토론 요약 뒤에 반론을 덧붙임,사람이 써 보고 평가,직결,https://doi.org/10.1016/j.ipm.2025.104258
-9,1순위,8,Learner Agency in Collaborative Writing,BJET 2025,2025,British Journal of Educational Technology,SSCI Q1 · IF 13.0,Interface,,GPT 작문 도구에 논증 개요와 유사도 보기 추가,사람이 써 보고 평가,직결,https://doi.org/10.1111/bjet.70015
-10,1순위,8,Friction: LLM-Assisted Reflection on Writing Feedback,CHI 2025,2025,CHI,ICORE A*,Interface,ui,피드백을 단위로 나누고 열지도와 적응형 힌트로 구조화된 성찰을 이끄는 인터페이스,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714316
-11,1순위,8,MindfulDiary,Kim 외 2024,2024,CHI,ICORE A*,System Prompt · Interface,,임상 지침을 따르는 상태 기반 대화로 일기 작성 지원,사람이 써 보고 평가,직결,https://doi.org/10.1145/3613904.3642937
-12,1순위,7,SourceTrace,Computers & Education Open 2026,2026,Computers and Education Open,ESCI Q1 · IF 12.3,Interface,ui,수사 구조 분류·근거 판단·반론 작성 후에만 AI 문장을 초안에 옮기게 함,사람이 써 보고 평가,직결,https://doi.org/10.1016/j.caeo.2026.100434
-13,1순위,7,Pedagogical Steering (Productive Failure),Puech 외 2025,2025,ACL Findings,ICORE A* · Findings,System Prompt,,생산적 실패 학습 설계의 전이 그래프를 따르도록 프롬프트 최적화,사람이 써 보고 평가,직결,https://doi.org/10.18653/v1/2025.findings-acl.1348
-14,1순위,7,Cognitive Forcing for Better Decision-Making,2025,2025,PACM HCI (CSCW),ESCI Q1 · IF 4.9,Interface,,설명 없음·부분·전체 설명으로 AI 제안 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3710946
-15,1순위,7,LLM-Powered Devil's Advocate,Chiang 외 2024,2024,IUI,ICORE A,System Prompt,,AI 추천이나 다수 의견에 반론하는 악마의 대변인 4종,사람이 써 보고 평가,직결,https://doi.org/10.1145/3640543.3645199
-16,1순위,7,To Trust or to Think (인지 강제),Buçinca 외 2021,2021,PACM HCI (CSCW),ESCI Q1 · IF 4.9,Interface,,AI 설명 전에 사용자 판단을 요구하는 인지 강제 3종,사람이 써 보고 평가,직결,https://doi.org/10.1145/3449287
-17,1순위,6,Tailor-Mind,IEEE VIS 2024,2024,IEEE TVCG,SCIE Q1 · IF 6.8,Training · Interface,,자기조절학습을 돕도록 파인튜닝한 LLM을 시각화 학습 시스템에 결합,사람이 써 보고 평가,인접,https://doi.org/10.1109/tvcg.2024.3456145
-18,1순위,6,ChaCha,Seo 외 2024,2024,CHI,ICORE A*,System Prompt,,상태 기계와 LLM을 결합해 아동의 감정 표현 유도,사람이 써 보고 평가,인접,https://doi.org/10.1145/3613904.3642152
-19,1순위,6,Varied Scaffolding Levels in Co-writing,Dhillon 외 2024,2024,CHI,ICORE A*,Interface · System Prompt,,도움 없음·다음 문장·다음 문단 제안 수준 비교,사람이 써 보고 평가,인접,https://doi.org/10.1145/3613904.3642134
-20,1순위,6,CoPoet,Chakrabarty 외 2022,2022,EMNLP,ICORE A*,Training,,다양한 작문 지시로 지시 튜닝한 공동 시 쓰기 모델,사람이 써 보고 평가,인접,https://doi.org/10.18653/v1/2022.emnlp-main.460
-21,1순위,6,Encouraging Thought Before Completion,2026,2026,CHIWORK,ICORE 미등재,Interface,ui,AI 도움 전에 과제에 맞춘 가벼운 준비 행동 요구,사람이 써 보고 평가,직결,https://doi.org/10.1145/3808045.3808049
-22,1순위,6,Metacognitive Prompts in GenAI Search,ASIS&T 2025,2025,Proc. ASIS&T,학술대회 프로시딩 · 등급 없음,Interface,,생성형 AI 검색 중 멈추고 돌아보게 하는 메타인지 질문,사람이 써 보고 평가,직결,https://doi.org/10.1002/pra2.1287
-23,1순위,6,CFF in Human-AI Data Generation,2025,2025,CHIWORK,ICORE 미등재,Interface,ui,LLM 보조 데이터 생성 중 cognitive forcing function 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3729176.3729179
-24,1순위,6,Supporting Self-Reflection at Scale,Kumar 외 2024,2024,L@S,ICORE B,System Prompt,,수업 뒤 성찰 대화를 LLM이 진행,사람이 써 보고 평가,직결,https://doi.org/10.1145/3657604.3662042
-25,1순위,6,"“I'm Not Sure, But...”",Kim 외 2024,2024,FAccT,ICORE 미등재,System Prompt,,응답에 1인칭 불확실성 표현을 넣음,사람이 써 보고 평가,직결,https://doi.org/10.1145/3630106.3658941
-26,2순위,5,Frictional Agent Alignment Framework,ACL 2025,2025,ACL,ICORE A*,Training,pref,믿음 어긋남을 찾는 정책과 개입 응답 정책을 함께 학습해 숙고를 유도하는 프릭션 응답 생성,사용자 없음,직결,https://doi.org/10.18653/v1/2025.acl-long.542
-27,2순위,5,Multi-Level Feedback for Novice Peer Counselors,Chaszczewicz 외 2024,2024,ACL,ICORE A*,Training,,초보 상담자 대화에 다단계 피드백을 생성하도록 자기개선 학습,역할 참여자,인접,https://doi.org/10.18653/v1/2024.acl-long.227
-28,2순위,5,Interactive Reasoning (Hippo),2026,2026,IUI,ICORE A,Interface,,사고 과정을 주제 위계로 보여 주고 사용자가 편집·조정,사람이 써 보고 평가,인접,https://doi.org/10.1145/3742413.3789091
-29,2순위,5,Steering AI Tutors Through System Prompts,CS1 교차 실험 2026,2026,ICER,ICORE A,System Prompt,prompt,자기조절학습 주기와 ICAP 틀을 시스템 프롬프트에 넣은 튜터 두 개 비교,사람이 써 보고 평가,인접,https://doi.org/10.1145/3765964.3811656
-30,2순위,5,Generative Co-Learners,2025,2025,PACM HCI,ESCI Q1 · IF 4.9,System Prompt · Interface,,AI 에이전트가 함께 배우는 동료 학습자 역할,사람이 써 보고 평가,인접,https://doi.org/10.1145/3701198
-31,2순위,5,Self-Explanation Tutor for CS1,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,학생의 자기설명에 LLM이 즉시 피드백,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2608.25180
-32,2순위,5,Cognitive Forcing Functions in AI-Assisted Writing,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,,AI 실행 계획 검토 때 가정 점검·가정 질문을 강제,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2601.18033
-33,2순위,5,Constraint-First Thinking-Partner Pilot,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface · System Prompt,,제약 우선 설계로 ChatGPT를 사고 동료로 배치,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2609.38029
-34,2순위,5,Who Thinks First? Engage-to-Unlock GenAI,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,과제에 먼저 참여해야 AI 기능이 열리는 장치,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2610.01518
-35,2순위,5,Metacognitive Scaffolds Create Productive Friction,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,목표 설정과 과제 분해를 돕는 메타인지 비계를 AI 글쓰기 중 제시,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2610.30945
-36,2순위,5,Rethinking Frictionless Design (NeuroIS),arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,결정 시점에 의도적 프릭션을 넣은 챗봇 세 형식 비교,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2612.11295
-37,2순위,5,Domain-Specific GenAI Provocations,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,"해명·근거를 묻는 도발 질문을 ArtBot, Privy 도구에 넣음",사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2603.19975
-38,2순위,5,Conversational Agents as Catalysts for Critical Thinking,Lee 외 2025,2025,arXiv,프리프린트(심사 전),System Prompt,,권력 불균형 집단에서 다수 입장에 반론하는 LLM,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2503.14263
-39,2순위,5,Revealing LLM Stochasticity,arXiv 2025,2025,arXiv,프리프린트(심사 전),Interface,,응답 1개·10개·유사점 강조 10개 제시,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2503.16114
-40,2순위,5,Modulating Language Model Experiences through Frictions,arXiv 2024,2024,arXiv,프리프린트(심사 전),Interface,ui,"모델 접근을 막는 버튼, 사용자 전문성 알림 같은 사용성 프릭션",사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2407.12804
-41,2순위,5,Thinking Assistants,Park 외 2023,2023,arXiv,프리프린트(심사 전),System Prompt,,전문 지식에 근거한 성찰 질문을 먼저 하고 조언,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2312.06024
-42,2순위,4,From Problem-Solving to Teaching Problem-Solving,EMNLP 2025,2025,EMNLP,ICORE A*,Training,,"시뮬레이션 학생 대화로 온라인 RL, 교수 품질과 정답률 보상 가중",LLM 시뮬레이션,인접,https://doi.org/10.18653/v1/2025.emnlp-main.15
-43,2순위,4,SocraticLM,Liu 외 2024,2024,NeurIPS,ICORE A*,Training,,GPT-4 다중 에이전트로 만든 소크라테스식 대화 3.5만 건으로 6B 모델 파인튜닝,LLM 시뮬레이션,인접,https://doi.org/10.52202/079017-2721
-44,2순위,4,PROF (Closing the Loop),Nair 외 2024,2024,EMNLP,ICORE A*,Training,,LM이 시뮬레이션한 학생 수정 결과로 피드백 생성기를 반복 최적화,LLM 시뮬레이션,인접,https://doi.org/10.18653/v1/2024.emnlp-main.928
-45,2순위,4,MI-style Reflections via Distillation,Brown 외 2024,2024,EACL,ICORE A,Training,,GPT-4가 만든 동기강화상담식 반영 응답을 GPT-2로 증류,역할 참여자,인접,https://doi.org/10.18653/v1/2024.eacl-long.75
-46,2순위,4,MathDial,Macina 외 2023,2023,EMNLP Findings,ICORE A* · Findings,Training,,교사와 LLM 학생이 만든 대화 약 3천 건 데이터셋으로 파인튜닝,역할 참여자,인접,https://doi.org/10.18653/v1/2023.findings-emnlp.372
-47,2순위,4,Socratic Question Generation,Ang 외 2023,2023,EACL,ICORE A,Training,,논증 맥락에서 소크라테스식 질문을 생성하도록 프롬프트 튜닝,역할 참여자,인접,https://doi.org/10.18653/v1/2023.eacl-main.12
-48,2순위,4,Three LLM Support Configurations,CHB: Artificial Humans 2026,2026,Computers in Human Behavior: Artificial Humans,JIF 없음 (2023 창간),Interface · System Prompt,,LLM 없음·정답 제한 피드백·무제한 대화 비교,사람이 써 보고 평가,인접,https://doi.org/10.1016/j.chbah.2026.100421
-49,2순위,4,SYNthia,2025,2025,Creativity & Cognition,ICORE B,Interface,,사용자가 자연어로 단어 제안을 조정,사람이 써 보고 평가,인접,https://doi.org/10.1145/3698061.3734401
-50,3순위,3,Know Your Mistakes,ACL 2025,2025,ACL,ICORE A*,Model,struct,오류 탐지 헤드를 더하고 확인 질문(프릭션) 턴을 넣어 과의존 방지,사용자 없음,인접,https://doi.org/10.18653/v1/2025.acl-long.1399
-51,3순위,3,Language Models as Science Tutors,Chevalier 외 2024,2024,ICML,ICORE A*,Training,,교과서 기반 합성 튜터링 대화 8만 건으로 Llemma 파인튜닝,사용자 없음,인접,https://doi.org/10.48550/arxiv.2402.11111
-52,3순위,3,BIPED,ACL 2024,2024,ACL,ICORE A*,Training · System Prompt,,교수 화행을 먼저 예측한 뒤 응답 생성(영어 학습),사용자 없음,인접,https://doi.org/10.18653/v1/2024.acl-long.186
-53,3순위,3,Training LLM-Based Tutors to Improve Student Learning,AIED 2025,2025,AIED,ICORE A,Training,,시뮬레이션 학생의 정답 가능성을 보상으로 한 선호 학습,LLM 시뮬레이션,인접,https://doi.org/10.1007/978-3-031-98414-3_18
-54,3순위,3,Amplifying Minority Voices,Lee 외 2025,2025,IUI Companion,컴패니언(짧은 논문),System Prompt,,소수 의견을 LLM이 자기 말로 바꿔 익명으로 제시,확인 불가,직결,https://doi.org/10.1145/3708557.3716334
-55,3순위,3,AutoTutor meets LLMs (MWPTutor),Chowdhury 외 2024,2024,L@S,ICORE B,System Prompt,,미리 정한 상태 기계의 슬롯을 LLM이 채우는 하이브리드,역할 참여자,인접,https://doi.org/10.1145/3657604.3662041
-56,3순위,3,Teaching an LLM Tutor to Withhold the Answer,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,LLM 밖의 규칙 정책·필터·판정 LLM으로 정답 노출 차단,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2608.12292
-57,3순위,3,Faithful Where It Can Be Checked,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,진로 성찰 에이전트의 시스템 프롬프트 준수를 무작위 실험 자료로 감사,사람이 써 보고 평가,인접,https://doi.org/10.48550/arxiv.2609.19635
-58,3순위,3,Designing an AI Agent That Does Not Tutor,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,평가 단서(칭찬·말투·길이) 누출을 줄이는 설계 규칙을 8개 버전으로 도출,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2610.22949
-59,3순위,3,Better Slow than Sorry,arXiv 2025,2025,arXiv,프리프린트(심사 전),System Prompt,pipeline,대화를 늦춰 가정을 드러내는 positive friction 행위 분류와 대화 시스템 적용,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2501.17348
-60,3순위,2,SocraticLLM (SocraticMATH),Ding 외 2024,2024,CIKM,ICORE A,Training · System Prompt,,지식 보강 다단계 파이프라인과 소크라테스식 수학 대화 데이터셋,사용자 없음,인접,https://doi.org/10.1145/3627673.3679881
-61,3순위,2,Pedagogical Alignment of LLMs,Sonkar 외 2024,2024,EMNLP Findings,ICORE A* · Findings,Training,,정답 제시보다 단계적 비계를 선호하도록 선호 학습,사용자 없음,인접,https://doi.org/10.18653/v1/2024.findings-emnlp.797
-62,3순위,2,ConvoLearn,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,,대화식 교수 차원 표지가 붙은 반합성 대화로 Mistral-7B 파인튜닝,역할 참여자,인접,https://doi.org/10.48550/arxiv.2601.08950
-63,3순위,2,LearnLM,LearnLM Team 2024,2024,arXiv,프리프린트(심사 전),Training,,교수 행동 지시를 따르도록 SFT·RLHF로 Gemini와 공동 학습,역할 참여자,인접,https://doi.org/10.48550/arxiv.2412.16429
-64,3순위,1,Letting Tutor Personas Speak Up,"Lee 외, BEA 2026",2026,BEA (ACL 워크숍),워크숍,Model,steer,튜터–학생 대화에서 학습한 조정 벡터로 튜터 페르소나 쪽으로 응답을 이끎,사용자 없음,인접,https://doi.org/10.18653/v1/2026.bea-1.7
-65,3순위,1,EULER,AIxEDU 2024,2024,CEUR-WS,워크숍,Training,,GPT-4o가 고른 선호 쌍으로 DPO 파인튜닝해 소크라테스식 응답 유도,사용자 없음,인접,https://ceur-ws.org/Vol-3879/AIxEDU2024_paper_26.pdf
-66,3순위,1,PEARL,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,,교수 보상 모델과 학생 인지 상태 시뮬레이터로 다목적 RL,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2605.29582
-67,3순위,1,Mitigating Scaffolding Collapse in Socratic Tutors,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,pref,SFT 후 내부 표상 정렬 손실을 더한 선호 최적화로 압박 속에서도 답을 주지 않게 함,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2607.19371
-68,3순위,1,Auditable Release Control for Pedagogical Leakage,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,pipeline,생성 후 공개 통제 층으로 허용 전 정답·결정적 추론 공개를 막음,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2608.00515
-69,3순위,1,Fine-Tuning Open-Weight LMs for CBT,arXiv 2024,2024,arXiv,프리프린트(심사 전),Training,,합성 인지행동치료 전사로 7–8B 오픈 모델 파인튜닝,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2412.00251
-70,3순위,0,PIVOT,arXiv 2026,2026,arXiv,프리프린트(심사 전),Model,steer,선호 쌍에서 학습한 조정 벡터를 대화 중 적용해 비계·힌트·성찰 유도 같은 교수 행동 선택,사용자 없음,인접,https://doi.org/10.48550/arxiv.2608.07509
-71,3순위,0,TeachLM,Polygence 연구팀 2025,2025,arXiv,프리프린트(심사 전),Training,,실제 1:1 튜터링 약 10만 시간 기록으로 효율적 파인튜닝,사용자 없음,인접,https://doi.org/10.48550/arxiv.2510.05087
-72,3순위,0,CBT Response Generation vs Socratic Questioning,arXiv 2024,2024,arXiv,프리프린트(심사 전),Training,,공감 상담 데이터로 파인튜닝한 응답과 소크라테스식 질문 비교,확인 불가,인접,https://doi.org/10.48550/arxiv.2401.15966
+﻿순서,게재처 단계,제목,저자·연도,연도,게재처,색인·분위·IF 또는 학술대회 등급,개입한 레이어,하위 단계,개입 내용,평가 방식,주제,링크
+1,1 SCI·SSCI,Learner Agency in Collaborative Writing,BJET 2025,2025,British Journal of Educational Technology,SSCI Q1 · IF 13.0,Interface,,GPT 작문 도구에 논증 개요와 유사도 보기 추가,사람이 써 보고 평가,직결,https://doi.org/10.1111/bjet.70015
+2,1 SCI·SSCI,Counter-Arguments in Discussion Summaries,IPM 2025,2025,Information Processing & Management,SSCI Q1 · IF 8.1,Interface · System Prompt,,토론 요약 뒤에 반론을 덧붙임,사람이 써 보고 평가,직결,https://doi.org/10.1016/j.ipm.2025.104258
+3,1 SCI·SSCI,Tailor-Mind,IEEE VIS 2024,2024,IEEE TVCG,SCIE Q1 · IF 6.8,Training · Interface,,자기조절학습을 돕도록 파인튜닝한 LLM을 시각화 학습 시스템에 결합,사람이 써 보고 평가,인접,https://doi.org/10.1109/tvcg.2024.3456145
+4,1 SCI·SSCI,Designing Cognitive Friction with Concept Suppression,HCI 저널 2026,2026,Human-Computer Interaction,SCIE Q1 · IF 5.8,Training,edit,가중치 수준 개념 억제(unlearning)로 사용자가 개념을 스스로 만들게 함,사람이 써 보고 평가,직결,https://doi.org/10.1080/07370024.2026.2708617
+5,2 ICORE A*,Hybrid LLM-Embedded Dialogue for Learner Reflection,Sharma 외 2026,2026,CHI,ICORE A*,System Prompt,,이론 기반 규칙 대화 틀 안에 LLM을 넣어 성찰 심화 시점 결정,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2602.20486
+6,2 ICORE A*,Design Friction for Writing with AI Chatbots,UIST 2026,2026,UIST,ICORE A*,Interface,ui,"입력 비례 출력, 단계적 공개, 문장 수 제한 세 가지 턴 단위 프릭션",사람이 써 보고 평가,직결,https://doi.org/10.1145/3830397.3841823
+7,2 ICORE A*,ExploreSelf,Song 외 2025,2025,CHI,ICORE A*,System Prompt · Interface,,적응형 성찰 질문과 사용자 주도 탐색 화면,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3713883
+8,2 ICORE A*,"ExtendAI (AI, Help Me Think)",Reicherts 외 2025,2025,CHI,ICORE A*,Interface,,사용자가 먼저 쓴 계획 안에 AI 피드백을 넣음,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3713295
+9,2 ICORE A*,To Rely or Not to Rely?,CHI 2025,2025,CHI,ICORE A*,Interface · System Prompt,,사용자가 먼저 독립 답을 낸 뒤 LLM 답과 의존 개입 3종 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714097
+10,2 ICORE A*,Fostering Appropriate Reliance on LLMs,Kim 외 2025,2025,CHI,ICORE A*,Interface,,설명·출처·불일치 표시를 바꿈,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714020
+11,2 ICORE A*,Friction: LLM-Assisted Reflection on Writing Feedback,CHI 2025,2025,CHI,ICORE A*,Interface,ui,피드백을 단위로 나누고 열지도와 적응형 힌트로 구조화된 성찰을 이끄는 인터페이스,사람이 써 보고 평가,직결,https://doi.org/10.1145/3706598.3714316
+12,2 ICORE A*,MindfulDiary,Kim 외 2024,2024,CHI,ICORE A*,System Prompt · Interface,,임상 지침을 따르는 상태 기반 대화로 일기 작성 지원,사람이 써 보고 평가,직결,https://doi.org/10.1145/3613904.3642937
+13,2 ICORE A*,ChaCha,Seo 외 2024,2024,CHI,ICORE A*,System Prompt,,상태 기계와 LLM을 결합해 아동의 감정 표현 유도,사람이 써 보고 평가,인접,https://doi.org/10.1145/3613904.3642152
+14,2 ICORE A*,Varied Scaffolding Levels in Co-writing,Dhillon 외 2024,2024,CHI,ICORE A*,Interface · System Prompt,,도움 없음·다음 문장·다음 문단 제안 수준 비교,사람이 써 보고 평가,인접,https://doi.org/10.1145/3613904.3642134
+15,2 ICORE A*,CoPoet,Chakrabarty 외 2022,2022,EMNLP,ICORE A*,Training,,다양한 작문 지시로 지시 튜닝한 공동 시 쓰기 모델,사람이 써 보고 평가,인접,https://doi.org/10.18653/v1/2022.emnlp-main.460
+16,2 ICORE A*,Multi-Level Feedback for Novice Peer Counselors,Chaszczewicz 외 2024,2024,ACL,ICORE A*,Training,,초보 상담자 대화에 다단계 피드백을 생성하도록 자기개선 학습,역할 참여자,인접,https://doi.org/10.18653/v1/2024.acl-long.227
+17,2 ICORE A*,From Problem-Solving to Teaching Problem-Solving,EMNLP 2025,2025,EMNLP,ICORE A*,Training,,"시뮬레이션 학생 대화로 온라인 RL, 교수 품질과 정답률 보상 가중",LLM 시뮬레이션,인접,https://doi.org/10.18653/v1/2025.emnlp-main.15
+18,2 ICORE A*,SocraticLM,Liu 외 2024,2024,NeurIPS,ICORE A*,Training,,GPT-4 다중 에이전트로 만든 소크라테스식 대화 3.5만 건으로 6B 모델 파인튜닝,LLM 시뮬레이션,인접,https://doi.org/10.52202/079017-2721
+19,2 ICORE A*,PROF (Closing the Loop),Nair 외 2024,2024,EMNLP,ICORE A*,Training,,LM이 시뮬레이션한 학생 수정 결과로 피드백 생성기를 반복 최적화,LLM 시뮬레이션,인접,https://doi.org/10.18653/v1/2024.emnlp-main.928
+20,2 ICORE A*,Know Your Mistakes,ACL 2025,2025,ACL,ICORE A*,Model,struct,오류 탐지 헤드를 더하고 확인 질문(프릭션) 턴을 넣어 과의존 방지,사용자 없음,인접,https://doi.org/10.18653/v1/2025.acl-long.1399
+21,2 ICORE A*,Frictional Agent Alignment Framework,ACL 2025,2025,ACL,ICORE A*,Training,pref,믿음 어긋남을 찾는 정책과 개입 응답 정책을 함께 학습해 숙고를 유도하는 프릭션 응답 생성,사용자 없음,직결,https://doi.org/10.18653/v1/2025.acl-long.542
+22,2 ICORE A*,Language Models as Science Tutors,Chevalier 외 2024,2024,ICML,ICORE A*,Training,,교과서 기반 합성 튜터링 대화 8만 건으로 Llemma 파인튜닝,사용자 없음,인접,https://doi.org/10.48550/arxiv.2402.11111
+23,2 ICORE A*,BIPED,ACL 2024,2024,ACL,ICORE A*,Training · System Prompt,,교수 화행을 먼저 예측한 뒤 응답 생성(영어 학습),사용자 없음,인접,https://doi.org/10.18653/v1/2024.acl-long.186
+24,3 ICORE A,Interactive Reasoning (Hippo),2026,2026,IUI,ICORE A,Interface,,사고 과정을 주제 위계로 보여 주고 사용자가 편집·조정,사람이 써 보고 평가,인접,https://doi.org/10.1145/3742413.3789091
+25,3 ICORE A,Steering AI Tutors Through System Prompts,CS1 교차 실험 2026,2026,ICER,ICORE A,System Prompt,prompt,자기조절학습 주기와 ICAP 틀을 시스템 프롬프트에 넣은 튜터 두 개 비교,사람이 써 보고 평가,인접,https://doi.org/10.1145/3765964.3811656
+26,3 ICORE A,LLM-Powered Devil's Advocate,Chiang 외 2024,2024,IUI,ICORE A,System Prompt,,AI 추천이나 다수 의견에 반론하는 악마의 대변인 4종,사람이 써 보고 평가,직결,https://doi.org/10.1145/3640543.3645199
+27,3 ICORE A,MI-style Reflections via Distillation,Brown 외 2024,2024,EACL,ICORE A,Training,,GPT-4가 만든 동기강화상담식 반영 응답을 GPT-2로 증류,역할 참여자,인접,https://doi.org/10.18653/v1/2024.eacl-long.75
+28,3 ICORE A,Socratic Question Generation,Ang 외 2023,2023,EACL,ICORE A,Training,,논증 맥락에서 소크라테스식 질문을 생성하도록 프롬프트 튜닝,역할 참여자,인접,https://doi.org/10.18653/v1/2023.eacl-main.12
+29,3 ICORE A,Training LLM-Based Tutors to Improve Student Learning,AIED 2025,2025,AIED,ICORE A,Training,,시뮬레이션 학생의 정답 가능성을 보상으로 한 선호 학습,LLM 시뮬레이션,인접,https://doi.org/10.1007/978-3-031-98414-3_18
+30,3 ICORE A,SocraticLLM (SocraticMATH),Ding 외 2024,2024,CIKM,ICORE A,Training · System Prompt,,지식 보강 다단계 파이프라인과 소크라테스식 수학 대화 데이터셋,사용자 없음,인접,https://doi.org/10.1145/3627673.3679881
+31,4 A* Findings,Pedagogical Steering (Productive Failure),Puech 외 2025,2025,ACL Findings,ICORE A* · Findings,System Prompt,,생산적 실패 학습 설계의 전이 그래프를 따르도록 프롬프트 최적화,사람이 써 보고 평가,직결,https://doi.org/10.18653/v1/2025.findings-acl.1348
+32,4 A* Findings,MathDial,Macina 외 2023,2023,EMNLP Findings,ICORE A* · Findings,Training,,교사와 LLM 학생이 만든 대화 약 3천 건 데이터셋으로 파인튜닝,역할 참여자,인접,https://doi.org/10.18653/v1/2023.findings-emnlp.372
+33,4 A* Findings,Pedagogical Alignment of LLMs,Sonkar 외 2024,2024,EMNLP Findings,ICORE A* · Findings,Training,,정답 제시보다 단계적 비계를 선호하도록 선호 학습,사용자 없음,인접,https://doi.org/10.18653/v1/2024.findings-emnlp.797
+34,5 ESCI,SourceTrace,Computers & Education Open 2026,2026,Computers and Education Open,ESCI Q1 · IF 12.3,Interface,ui,수사 구조 분류·근거 판단·반론 작성 후에만 AI 문장을 초안에 옮기게 함,사람이 써 보고 평가,직결,https://doi.org/10.1016/j.caeo.2026.100434
+35,5 ESCI,Generative Co-Learners,2025,2025,PACM HCI,ESCI Q1 · IF 4.9,System Prompt · Interface,,AI 에이전트가 함께 배우는 동료 학습자 역할,사람이 써 보고 평가,인접,https://doi.org/10.1145/3701198
+36,5 ESCI,Cognitive Forcing for Better Decision-Making,2025,2025,PACM HCI (CSCW),ESCI Q1 · IF 4.9,Interface,,설명 없음·부분·전체 설명으로 AI 제안 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3710946
+37,5 ESCI,To Trust or to Think (인지 강제),Buçinca 외 2021,2021,PACM HCI (CSCW),ESCI Q1 · IF 4.9,Interface,,AI 설명 전에 사용자 판단을 요구하는 인지 강제 3종,사람이 써 보고 평가,직결,https://doi.org/10.1145/3449287
+38,6 ICORE B,SYNthia,2025,2025,Creativity & Cognition,ICORE B,Interface,,사용자가 자연어로 단어 제안을 조정,사람이 써 보고 평가,인접,https://doi.org/10.1145/3698061.3734401
+39,6 ICORE B,Supporting Self-Reflection at Scale,Kumar 외 2024,2024,L@S,ICORE B,System Prompt,,수업 뒤 성찰 대화를 LLM이 진행,사람이 써 보고 평가,직결,https://doi.org/10.1145/3657604.3662042
+40,6 ICORE B,AutoTutor meets LLMs (MWPTutor),Chowdhury 외 2024,2024,L@S,ICORE B,System Prompt,,미리 정한 상태 기계의 슬롯을 LLM이 채우는 하이브리드,역할 참여자,인접,https://doi.org/10.1145/3657604.3662041
+41,7 등급 없음,Three LLM Support Configurations,CHB: Artificial Humans 2026,2026,Computers in Human Behavior: Artificial Humans,JIF 없음 (2023 창간),Interface · System Prompt,,LLM 없음·정답 제한 피드백·무제한 대화 비교,사람이 써 보고 평가,인접,https://doi.org/10.1016/j.chbah.2026.100421
+42,7 등급 없음,Encouraging Thought Before Completion,2026,2026,CHIWORK,ICORE 미등재,Interface,ui,AI 도움 전에 과제에 맞춘 가벼운 준비 행동 요구,사람이 써 보고 평가,직결,https://doi.org/10.1145/3808045.3808049
+43,7 등급 없음,Metacognitive Prompts in GenAI Search,ASIS&T 2025,2025,Proc. ASIS&T,학술대회 프로시딩 · 등급 없음,Interface,,생성형 AI 검색 중 멈추고 돌아보게 하는 메타인지 질문,사람이 써 보고 평가,직결,https://doi.org/10.1002/pra2.1287
+44,7 등급 없음,CFF in Human-AI Data Generation,2025,2025,CHIWORK,ICORE 미등재,Interface,ui,LLM 보조 데이터 생성 중 cognitive forcing function 제시,사람이 써 보고 평가,직결,https://doi.org/10.1145/3729176.3729179
+45,7 등급 없음,"“I'm Not Sure, But...”",Kim 외 2024,2024,FAccT,ICORE 미등재,System Prompt,,응답에 1인칭 불확실성 표현을 넣음,사람이 써 보고 평가,직결,https://doi.org/10.1145/3630106.3658941
+46,8 워크숍,Letting Tutor Personas Speak Up,"Lee 외, BEA 2026",2026,BEA (ACL 워크숍),워크숍,Model,steer,튜터–학생 대화에서 학습한 조정 벡터로 튜터 페르소나 쪽으로 응답을 이끎,사용자 없음,인접,https://doi.org/10.18653/v1/2026.bea-1.7
+47,8 워크숍,Amplifying Minority Voices,Lee 외 2025,2025,IUI Companion,컴패니언(짧은 논문),System Prompt,,소수 의견을 LLM이 자기 말로 바꿔 익명으로 제시,확인 불가,직결,https://doi.org/10.1145/3708557.3716334
+48,8 워크숍,EULER,AIxEDU 2024,2024,CEUR-WS,워크숍,Training,,GPT-4o가 고른 선호 쌍으로 DPO 파인튜닝해 소크라테스식 응답 유도,사용자 없음,인접,https://ceur-ws.org/Vol-3879/AIxEDU2024_paper_26.pdf
+49,9 프리프린트,Faithful Where It Can Be Checked,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,진로 성찰 에이전트의 시스템 프롬프트 준수를 무작위 실험 자료로 감사,사람이 써 보고 평가,인접,https://doi.org/10.48550/arxiv.2609.19635
+50,9 프리프린트,Self-Explanation Tutor for CS1,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,학생의 자기설명에 LLM이 즉시 피드백,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2608.25180
+51,9 프리프린트,Cognitive Forcing Functions in AI-Assisted Writing,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,,AI 실행 계획 검토 때 가정 점검·가정 질문을 강제,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2601.18033
+52,9 프리프린트,Constraint-First Thinking-Partner Pilot,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface · System Prompt,,제약 우선 설계로 ChatGPT를 사고 동료로 배치,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2609.38029
+53,9 프리프린트,Who Thinks First? Engage-to-Unlock GenAI,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,과제에 먼저 참여해야 AI 기능이 열리는 장치,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2610.01518
+54,9 프리프린트,Metacognitive Scaffolds Create Productive Friction,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,목표 설정과 과제 분해를 돕는 메타인지 비계를 AI 글쓰기 중 제시,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2610.30945
+55,9 프리프린트,Rethinking Frictionless Design (NeuroIS),arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,결정 시점에 의도적 프릭션을 넣은 챗봇 세 형식 비교,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2612.11295
+56,9 프리프린트,Domain-Specific GenAI Provocations,arXiv 2026,2026,arXiv,프리프린트(심사 전),Interface,ui,"해명·근거를 묻는 도발 질문을 ArtBot, Privy 도구에 넣음",사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2603.19975
+57,9 프리프린트,Conversational Agents as Catalysts for Critical Thinking,Lee 외 2025,2025,arXiv,프리프린트(심사 전),System Prompt,,권력 불균형 집단에서 다수 입장에 반론하는 LLM,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2503.14263
+58,9 프리프린트,Revealing LLM Stochasticity,arXiv 2025,2025,arXiv,프리프린트(심사 전),Interface,,응답 1개·10개·유사점 강조 10개 제시,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2503.16114
+59,9 프리프린트,Modulating Language Model Experiences through Frictions,arXiv 2024,2024,arXiv,프리프린트(심사 전),Interface,ui,"모델 접근을 막는 버튼, 사용자 전문성 알림 같은 사용성 프릭션",사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2407.12804
+60,9 프리프린트,Thinking Assistants,Park 외 2023,2023,arXiv,프리프린트(심사 전),System Prompt,,전문 지식에 근거한 성찰 질문을 먼저 하고 조언,사람이 써 보고 평가,직결,https://doi.org/10.48550/arxiv.2312.06024
+61,9 프리프린트,ConvoLearn,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,,대화식 교수 차원 표지가 붙은 반합성 대화로 Mistral-7B 파인튜닝,역할 참여자,인접,https://doi.org/10.48550/arxiv.2601.08950
+62,9 프리프린트,LearnLM,LearnLM Team 2024,2024,arXiv,프리프린트(심사 전),Training,,교수 행동 지시를 따르도록 SFT·RLHF로 Gemini와 공동 학습,역할 참여자,인접,https://doi.org/10.48550/arxiv.2412.16429
+63,9 프리프린트,PEARL,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,,교수 보상 모델과 학생 인지 상태 시뮬레이터로 다목적 RL,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2605.29582
+64,9 프리프린트,Teaching an LLM Tutor to Withhold the Answer,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,LLM 밖의 규칙 정책·필터·판정 LLM으로 정답 노출 차단,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2608.12292
+65,9 프리프린트,Designing an AI Agent That Does Not Tutor,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,,평가 단서(칭찬·말투·길이) 누출을 줄이는 설계 규칙을 8개 버전으로 도출,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2610.22949
+66,9 프리프린트,Mitigating Scaffolding Collapse in Socratic Tutors,arXiv 2026,2026,arXiv,프리프린트(심사 전),Training,pref,SFT 후 내부 표상 정렬 손실을 더한 선호 최적화로 압박 속에서도 답을 주지 않게 함,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2607.19371
+67,9 프리프린트,Auditable Release Control for Pedagogical Leakage,arXiv 2026,2026,arXiv,프리프린트(심사 전),System Prompt,pipeline,생성 후 공개 통제 층으로 허용 전 정답·결정적 추론 공개를 막음,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2608.00515
+68,9 프리프린트,Better Slow than Sorry,arXiv 2025,2025,arXiv,프리프린트(심사 전),System Prompt,pipeline,대화를 늦춰 가정을 드러내는 positive friction 행위 분류와 대화 시스템 적용,LLM 시뮬레이션,직결,https://doi.org/10.48550/arxiv.2501.17348
+69,9 프리프린트,Fine-Tuning Open-Weight LMs for CBT,arXiv 2024,2024,arXiv,프리프린트(심사 전),Training,,합성 인지행동치료 전사로 7–8B 오픈 모델 파인튜닝,LLM 시뮬레이션,인접,https://doi.org/10.48550/arxiv.2412.00251
+70,9 프리프린트,PIVOT,arXiv 2026,2026,arXiv,프리프린트(심사 전),Model,steer,선호 쌍에서 학습한 조정 벡터를 대화 중 적용해 비계·힌트·성찰 유도 같은 교수 행동 선택,사용자 없음,인접,https://doi.org/10.48550/arxiv.2608.07509
+71,9 프리프린트,TeachLM,Polygence 연구팀 2025,2025,arXiv,프리프린트(심사 전),Training,,실제 1:1 튜터링 약 10만 시간 기록으로 효율적 파인튜닝,사용자 없음,인접,https://doi.org/10.48550/arxiv.2510.05087
+72,9 프리프린트,CBT Response Generation vs Socratic Questioning,arXiv 2024,2024,arXiv,프리프린트(심사 전),Training,,공감 상담 데이터로 파인튜닝한 응답과 소크라테스식 질문 비교,확인 불가,인접,https://doi.org/10.48550/arxiv.2401.15966

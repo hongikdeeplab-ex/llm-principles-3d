@@ -57,7 +57,7 @@ export const S=[
 ["Constraint-First Thinking-Partner Pilot", "arXiv 2026", "U P", "제약 우선 설계로 ChatGPT를 사고 동료로 배치", "yes", null, "10.48550/arxiv.2609.38029", "arXiv", 2026, "프리프린트(심사 전)", 0, 2],
 ["Frictional Agent Alignment Framework", "ACL 2025", "T", "믿음 어긋남을 찾는 정책과 개입 응답 정책을 함께 학습해 숙고를 유도하는 프릭션 응답 생성", "none", "pref", "10.18653/v1/2025.acl-long.542", "ACL", 2025, "ICORE A*", 3, 2],
 ["Mitigating Scaffolding Collapse in Socratic Tutors", "arXiv 2026", "T", "SFT 후 내부 표상 정렬 손실을 더한 선호 최적화로 압박 속에서도 답을 주지 않게 함", "sim", "pref", "10.48550/arxiv.2607.19371", "arXiv", 2026, "프리프린트(심사 전)", 0, 1],
-["Designing Cognitive Friction with Concept Suppression", "HCI 저널 2026", "T", "가중치 수준 개념 억제(unlearning)로 사용자가 개념을 스스로 만들게 함", "yes", "edit", "10.1080/07370024.2026.2708617", "Human-Computer Interaction", 2026, "JCR Q1 · IF 5.8", 3, 2],
+["Designing Cognitive Friction with Concept Suppression", "HCI 저널 2026", "T", "가중치 수준 개념 억제(unlearning)로 사용자가 개념을 스스로 만들게 함", "yes", "edit", "10.1080/07370024.2026.2708617", "Human-Computer Interaction", 2026, "SCIE Q1 · IF 5.8", 3, 2],
 ["PIVOT", "arXiv 2026", "M", "선호 쌍에서 학습한 조정 벡터를 대화 중 적용해 비계·힌트·성찰 유도 같은 교수 행동 선택", "none", "steer", "10.48550/arxiv.2608.07509", "arXiv", 2026, "프리프린트(심사 전)", 0, 1],
 ["Letting Tutor Personas Speak Up", "Lee 외, BEA 2026", "M", "튜터–학생 대화에서 학습한 조정 벡터로 튜터 페르소나 쪽으로 응답을 이끎", "none", "steer", "10.18653/v1/2026.bea-1.7", "BEA (ACL 워크숍)", 2026, "워크숍", 1, 1],
 ["Steering AI Tutors Through System Prompts", "CS1 교차 실험 2026", "P", "자기조절학습 주기와 ICAP 틀을 시스템 프롬프트에 넣은 튜터 두 개 비교", "yes", "prompt", "10.1145/3765964.3811656", "ICER", 2026, "ICORE A", 2, 1],

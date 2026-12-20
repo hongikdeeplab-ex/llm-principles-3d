@@ -588,13 +588,16 @@ labels.flatMap(r=>[...r.o.element.querySelectorAll('.stc')]).forEach(e=>{const n
 const LCODE={Training:'T',Model:'M','System Prompt':'P',Interface:'U'};
 const tsOf=s=>s[5]==='edit'?-1:s[5]in TK?TK[s[5]]:TPREF.includes(s[0])?2:TRL.includes(s[0])?3:1;
 const ULAB={yes:'사람이 써 보고 평가',role:'역할 참여자',sim:'LLM 시뮬레이션',none:'사용자 없음',unk:'확인 불가'};
-// 읽는 순서: 평가 근거(0~3) + 게재처(0~3) + 주제 직결(0 또는 2). 6점 이상 1순위, 4~5점 2순위, 3점 이하 3순위
+// 게재처 단계: SCIE·SSCI 저널 → ICORE A* → ICORE A → A* Findings → ESCI 저널 → ICORE B → 등급 없는 학술대회·JIF 없는 저널 → 워크숍 → 프리프린트
+// 같은 단계 안에서는 IF 높은 순, 사람이 써 본 평가가 있는 순, 최신 순
+const VT=[['SCI·SSCI',/^(SCIE|SSCI)/],['ICORE A*',/^ICORE A\*$/],['ICORE A',/^ICORE A$/],['A* Findings',/Findings/],['ESCI',/^ESCI/],['ICORE B',/^ICORE B/],['등급 없음',/미등재|등급 없음|JIF 없음/],['워크숍',/워크숍|컴패니언/],['프리프린트',/프리프린트/]];
+const tier=s=>VT.findIndex(v=>v[1].test(s[9]))+1;
 const EVS={yes:3,role:2,sim:1,none:0,unk:0};
-const score=s=>EVS[s[4]]+s[10]+(s[11]===2?2:0),tier=s=>{const v=score(s);return v>=6?1:v>=4?2:3};
-const order=l=>[...l].sort((a,b)=>score(b)-score(a)||b[10]-a[10]||b[8]-a[8]);
+const ifv=s=>{const m=/IF ([\d.]+)/.exec(s[9]);return m?+m[1]:0};
+const order=l=>[...l].sort((a,b)=>tier(a)-tier(b)||ifv(b)-ifv(a)||EVS[b[4]]-EVS[a[4]]||b[8]-a[8]);
 const lnk=d=>d?(/^https?:/.test(d)?d:'https://doi.org/'+d):'';
-function showStudies(title,list){const L=order(list),tc=[1,2,3].map(t=>L.filter(s=>tier(s)===t).length);
- info.innerHTML=`<button class="sback">← 전체 표</button><div class="m" style="margin-bottom:6px;color:#B45CFF">Studies</div><div class="it">${title}<span class="ko">${list.length}편 · 읽는 순서로 정렬 · 1순위 ${tc[0]} · 2순위 ${tc[1]} · 3순위 ${tc[2]}</span></div><ul class="slist">${L.map(s=>`<li><div class="sth"><em class="tr t${tier(s)}">${tier(s)}순위</em><b>${s[0]}</b></div><span>${/외|Team|연구팀/.test(s[1])?s[1]:s[8]} · ${s[7]} · <i class="mt k${s[10]}">${s[9]}</i></span><span>${ULAB[s[4]]||''} · 주제 ${s[11]===2?'직결':'인접'} · ${score(s)}점</span><p>${s[3]}</p><span><a href="${lnk(s[6])}" target="_blank" rel="noopener" style="color:var(--l2)">${lnk(s[6]).replace('https://','')}</a></span></li>`).join('')}</ul>`;info.querySelector('.sback').onclick=()=>{info.innerHTML=STUDY_INFO;bindAll()};info.parentElement.scrollTop=0}
+function showStudies(title,list){const L=order(list),tc=VT.map((v,k)=>[v[0],L.filter(s=>tier(s)===k+1).length]).filter(x=>x[1]);
+ info.innerHTML=`<button class="sback">← 전체 표</button><div class="m" style="margin-bottom:6px;color:#B45CFF">Studies</div><div class="it">${title}<span class="ko">${list.length}편 · 게재처 높은 순 · ${tc.map(x=>x[0]+' '+x[1]).join(' · ')}</span></div><ul class="slist">${L.map(s=>`<li><div class="sth"><em class="tr t${tier(s)<=2?1:tier(s)<=5?2:3}">${VT[tier(s)-1][0]}</em><b>${s[0]}</b></div><span>${/외|Team|연구팀/.test(s[1])?s[1]:s[8]} · ${s[7]}${/IF|미등재|등급 없음|JIF 없음|컴패니언/.test(s[9])?` · <i class="mt k${s[10]}">${s[9]}</i>`:''}</span><span>${ULAB[s[4]]||''} · 주제 ${s[11]===2?'직결':'인접'}</span><p>${s[3]}</p><span><a href="${lnk(s[6])}" target="_blank" rel="noopener" style="color:var(--l2)">${lnk(s[6]).replace('https://','')}</a></span></li>`).join('')}</ul>`;info.querySelector('.sback').onclick=()=>{info.innerHTML=STUDY_INFO;bindAll()};info.parentElement.scrollTop=0}
 function bindAll(){const b=info.querySelector('.sall');if(b)b.onclick=()=>showStudies('전체 연구',S)}
 document.getElementById('labels').addEventListener('click',e=>{const c=e.target.closest('.stc,.stp');if(!c||!studyOn)return;e.stopPropagation();
  if(c.dataset.layer){const L=LCODE[c.dataset.layer];showStudies(c.dataset.layer+'에 개입한 연구',S.filter(s=>s[2].split(' ').includes(L)))}
@@ -606,14 +609,20 @@ const STUDY_INFO=`<div class="m" style="margin-bottom:6px;color:#B45CFF">Studies
 <table class="am"><tr><th>Training 안</th><th>편수</th><th>사람이 써 보고 평가</th></tr>${['Pre-training','SFT','Preference','RL'].map((n,k)=>`<tr><td>${n}</td><td>${TS[k][0]}</td><td>${TS[k][1]}</td></tr>`).join('')}<tr><td>가중치 편집(unlearning)</td><td>${TE[0]}</td><td>${TE[1]}</td></tr></table>
 <table class="am"><tr><th>Model 안</th><th>편수</th><th>사람이 써 보고 평가</th></tr><tr><td>Activation Steering</td><td>${MS.steer[0]}</td><td>${MS.steer[1]}</td></tr><tr><td>구조 추가</td><td>${MS.struct[0]}</td><td>${MS.struct[1]}</td></tr></table>
 <p class="src">판의 보라색이 진할수록 그 레이어에 개입한 연구가 많습니다. "사람이 써 보고 평가"는 실제 학생·참여자가 그 시스템을 직접 써 본 연구 수입니다. 나머지는 LLM이 학생 역할을 하거나 자동 지표로만 평가했습니다. 두 레이어 이상에 개입한 연구는 레이어마다 셌습니다. 2026년 12월 20일 추가 검색(friction, cognitive forcing, activation steering, sycophancy)으로 18편을 더했습니다. 초록 기준 분류이며 원문 확인 전입니다.</p>
-<button class="sall">전체 ${S.length}편 읽는 순서로 보기 →</button>
-<details class="crit"><summary>읽는 순서 정한 규칙</summary>
-<p>세 항목 점수를 더해 정렬합니다. 6점 이상 1순위, 4~5점 2순위, 3점 이하 3순위. 같은 점수면 게재처 점수, 최신 연도 순입니다.</p>
-<table class="am"><tr><th>항목</th><th>점수</th></tr>
-<tr><td>평가 근거</td><td>사람이 써 보고 평가 3 · 역할 참여자 2 · LLM 시뮬레이션 1 · 사용자 없음 0</td></tr>
-<tr><td>게재처</td><td>SCIE·SSCI Q1 저널, ICORE A* 학술대회 3 · ESCI Q1 저널, ICORE A 학술대회, A* 학술대회의 Findings 2 · ICORE B·미등재 학술대회, 워크숍, JIF 없는 저널 1 · arXiv 프리프린트 0</td></tr>
-<tr><td>주제 직결</td><td>프릭션·인지 강제·성찰·판단 의존을 설계 목표로 둔 연구 2 · 튜터·교수법 정렬처럼 인접한 연구 0</td></tr></table>
-<p>지표: 저널은 JCR 2025(2026년 6월 발표) JIF와 분위, 학술대회는 ICORE2026 등급. 2026-12-20 확인. 주제 직결 여부는 제목·초록으로 판단해 1인이 표시했습니다.</p></details>
+<button class="sall">전체 ${S.length}편 게재처 높은 순으로 보기 →</button>
+<details class="crit"><summary>정렬 기준</summary>
+<p>게재처 단계 순으로 정렬합니다. 같은 단계 안에서는 IF가 높은 순, 실제 사용자가 써 보고 평가한 연구 먼저, 최신 연도 순입니다.</p>
+<table class="am"><tr><th>단계</th><th>해당 게재처</th></tr>
+<tr><td>1 SCI·SSCI</td><td>SCIE·SSCI 등재 저널 (이번 목록은 모두 Q1)</td></tr>
+<tr><td>2 ICORE A*</td><td>CHI, UIST, ACL, EMNLP, NeurIPS, ICML</td></tr>
+<tr><td>3 ICORE A</td><td>IUI, ICER, AIED, CIKM, EACL</td></tr>
+<tr><td>4 A* Findings</td><td>ACL·EMNLP Findings (본 학회 심사를 거쳤지만 본 학회 논문은 아님)</td></tr>
+<tr><td>5 ESCI</td><td>PACM HCI(CSCW 학회 논문, ICORE A), Computers and Education Open. IF는 있지만 SCI(E)·SSCI가 아님</td></tr>
+<tr><td>6 ICORE B</td><td>L@S, Creativity & Cognition</td></tr>
+<tr><td>7 등급 없음</td><td>ICORE 미등재 학술대회(FAccT, CHIWORK), ASIS&T 프로시딩, JIF가 없는 저널(CHB: Artificial Humans)</td></tr>
+<tr><td>8 워크숍</td><td>ACL BEA 워크숍, CEUR 워크숍, IUI 컴패니언</td></tr>
+<tr><td>9 프리프린트</td><td>arXiv (심사 전)</td></tr></table>
+<p>지표: 저널은 JCR 2025(2026년 6월 발표) 색인·JIF·분위, 학술대회는 ICORE2026 등급. 2026-12-20 확인. ICORE 등급은 myhuiban.com 집계로 확인했으며 공식 포털 대조가 필요합니다.</p></details>
 <details class="crit"><summary>연구를 찾은 기준</summary>
 <p><b>1차 검색 (54편)</b> OpenAlex 전문 검색, 출판연도 2022~2026, 레이어별 검색식 12개마다 관련도 상위 50건. 제목 600건과 이전 검색 8건 → 초록 60편 → 54편.</p>
 <p><b>포함</b> LLM 기반 시스템 · 사용자의 학습·성찰·판단·작문 주체성을 지키거나 높이려는 목적 · 학습(SFT·RLHF·DPO·RL), 프롬프트·규칙 파이프라인, 인터페이스 가운데 하나 이상을 바꿈 · 모델 응답이나 사용자 결과를 평가한 실증 연구.</p>
