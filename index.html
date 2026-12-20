@@ -58,7 +58,6 @@ input[type=range]{width:100%;accent-color:var(--acc)}
 #orn{position:fixed;bottom:22px;left:calc((100vw - 384px)/2);transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(30px) saturate(160%);backdrop-filter:blur(30px) saturate(160%);border:1px solid var(--edge);z-index:5}
 #orn button{font:500 13px/1 var(--en);border:0;background:none;color:var(--l1);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .2s}
 #orn button:hover{background:var(--thin)}
-#orn #ostep{font-size:13px;color:var(--l2);padding:0 10px;min-width:120px;text-align:center}
 #orn .sep{width:1px;height:20px;background:rgba(255,255,255,.12);margin:0 4px}
 #orn .oplay{color:var(--acc)}
 #orn #ostudy{color:#B45CFF}#orn #ostudy.on{background:rgba(180,92,255,.18)}
@@ -181,7 +180,7 @@ input[type=range]{width:100%;accent-color:var(--acc)}
 <section class="sec sel" id="selsec"><div class="m sh">Selected<span class="ko">누른 도형</span></div><div id="info"><p class="ph">장면의 도형을 누르면 그것이 무엇인지 여기에 나타난다.</p></div></section>
 </div>
 </aside>
-<div id="orn"><button id="ohome">⌂ 처음</button><span class="sep"></span><button id="prev">← 이전</button><span id="ostep"></span><button id="next">다음 →</button><span class="sep"></span><button id="oplayP" class="oplay">▶ 원리</button><button id="oplayE" class="oplay">▶ 사례</button><span class="sep"></span><button id="ostudy">● 연구</button><span class="sep"></span><button id="oseq">순서도</button></div>
+<div id="orn"><button id="ohome">⌂ 처음</button><span class="sep"></span><button id="prev">← 이전</button><button id="next">다음 →</button><span class="sep"></span><button id="oplayP" class="oplay">▶ 원리</button><button id="oplayE" class="oplay">▶ 사례</button><span class="sep"></span><button id="ostudy">● 연구</button><span class="sep"></span><button id="oseq">순서도</button></div>
 
 <script type="module">
 import * as THREE from 'three';
@@ -543,7 +542,7 @@ function go(i){if(i<0||i>=STEPS.length)return;stopPlay();if(typeof setStudy==='f
  document.getElementById('ctlsec').style.display=s.ctl?'':'none';
  info.innerHTML=s.g==2?document.getElementById('spcardT').innerHTML:PHOLD;selBox.visible=false;closePops();renderCtl(s.ctl);
  tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.g==s.g));
- {const gs=STEPS.filter(x=>x.g==s.g);document.getElementById('ostep').textContent=`${i+1} / ${STEPS.length}단계 · ${GROUPS[s.g][0]}`+(gs.length>1?` ${gs.indexOf(s)+1}`:'')}
+ 
  document.getElementById('prev').disabled=i==0;document.getElementById('next').disabled=i==STEPS.length-1;
  const mob=innerWidth<700;camGoal.t.copy(s.cam[1]);camGoal.p.copy(s.cam[0]).sub(s.cam[1]).multiplyScalar(mob?1.7:1).add(s.cam[1]);animCam=true;
  if(s.from0)wCur.set(W[0]);
