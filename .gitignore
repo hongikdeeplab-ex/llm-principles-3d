@@ -1,0 +1,7 @@
+fonts/
+*.bak
+node_modules/
+index_v_horizontal.html
+studies.json
+package.json
+package-lock.json
