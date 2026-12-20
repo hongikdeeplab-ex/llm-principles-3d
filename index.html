@@ -589,14 +589,14 @@ const tsOf=s=>s[5]==='edit'?-1:s[5]in TK?TK[s[5]]:TPREF.includes(s[0])?2:TRL.inc
 const ULAB={yes:'사람이 써 보고 평가',role:'역할 참여자',sim:'LLM 시뮬레이션',none:'사용자 없음',unk:'확인 불가'};
 // 게재처 단계: SCIE·SSCI 저널 → ICORE A* → ICORE A → A* Findings → ESCI 저널 → ICORE B → 등급 없는 학술대회·JIF 없는 저널 → 워크숍 → 프리프린트
 // 같은 단계 안에서는 IF 높은 순, 사람이 써 본 평가가 있는 순, 최신 순
-const VT=[['SCI·SSCI',/^(SCIE|SSCI)/],['ICORE A*',/^ICORE A\*$/],['ICORE A',/^ICORE A$/],['A* Findings',/Findings/],['ESCI',/^ESCI/],['ICORE B',/^ICORE B/],['등급 없음',/미등재|등급 없음|JIF 없음/],['워크숍',/워크숍|컴패니언/],['프리프린트',/프리프린트/]];
+const VT=[['SCIE·SSCI',/^(SCIE|SSCI)/],['ICORE A*',/^ICORE A\*$/],['ICORE A',/^ICORE A$/],['A* Findings',/Findings/],['ESCI',/^ESCI/],['ICORE B',/^ICORE B/],['등급 없음',/미등재|등급 없음|JIF 없음/],['워크숍',/워크숍|컴패니언/],['프리프린트',/프리프린트/]];
 const tier=s=>VT.findIndex(v=>v[1].test(s[9]))+1;
 const EVS={yes:3,role:2,sim:1,none:0,unk:0};
 const ifv=s=>{const m=/IF ([\d.]+)/.exec(s[9]);return m?+m[1]:0};
 const order=l=>[...l].sort((a,b)=>tier(a)-tier(b)||ifv(b)-ifv(a)||EVS[b[4]]-EVS[a[4]]||b[8]-a[8]);
 const lnk=d=>d?(/^https?:/.test(d)?d:'https://doi.org/'+d):'';
 function showStudies(title,list){const L=order(list),tc=VT.map((v,k)=>[v[0],L.filter(s=>tier(s)===k+1).length]).filter(x=>x[1]);
- info.innerHTML=`<button class="sback">← 전체 표</button><div class="m" style="margin-bottom:6px;color:#B45CFF">Studies</div><div class="it">${title}<span class="ko">${list.length}편 · 게재처 높은 순 · ${tc.map(x=>x[0]+' '+x[1]).join(' · ')}</span></div><ul class="slist">${L.map(s=>`<li><div class="sth"><em class="tr t${tier(s)<=2?1:tier(s)<=5?2:3}">${VT[tier(s)-1][0]}</em><b>${s[0]}</b></div><span>${/외|Team|연구팀/.test(s[1])?s[1]:s[8]} · ${s[7]}${/IF|미등재|등급 없음|JIF 없음|컴패니언/.test(s[9])?` · <i class="mt k${s[10]}">${s[9]}</i>`:''}</span><span>${ULAB[s[4]]||''} · 주제 ${s[11]===2?'직결':'인접'}</span><p>${s[3]}</p><span><a href="${lnk(s[6])}" target="_blank" rel="noopener" style="color:var(--l2)">${lnk(s[6]).replace('https://','')}</a></span></li>`).join('')}</ul>`;info.querySelector('.sback').onclick=()=>{info.innerHTML=STUDY_INFO;bindAll()};info.parentElement.scrollTop=0}
+ info.innerHTML=`<button class="sback">← 전체 표</button><div class="m" style="margin-bottom:6px;color:#B45CFF">Studies</div><div class="it">${title}<span class="ko">${list.length}편 · 게재처 높은 순 · ${tc.map(x=>x[0]+' '+x[1]).join(' · ')}</span></div><ul class="slist">${L.map(s=>`<li><div class="sth"><em class="tr t${tier(s)<=2?1:tier(s)<=5?2:3}">${tier(s)===1?s[9].split(' ')[0]:VT[tier(s)-1][0]}</em><b>${s[0]}</b></div><span>${/외|Team|연구팀/.test(s[1])?s[1]:s[8]} · ${s[7]}${/IF|미등재|등급 없음|JIF 없음|컴패니언/.test(s[9])?` · <i class="mt k${s[10]}">${s[9]}</i>`:''}</span><span>${ULAB[s[4]]||''} · 주제 ${s[11]===2?'직결':'인접'}</span><p>${s[3]}</p><span><a href="${lnk(s[6])}" target="_blank" rel="noopener" style="color:var(--l2)">${lnk(s[6]).replace('https://','')}</a></span></li>`).join('')}</ul>`;info.querySelector('.sback').onclick=()=>{info.innerHTML=STUDY_INFO;bindAll()};info.parentElement.scrollTop=0}
 function bindAll(){const b=info.querySelector('.sall');if(b)b.onclick=()=>showStudies('전체 연구',S)}
 document.getElementById('labels').addEventListener('click',e=>{const c=e.target.closest('.stc,.stp');if(!c||!studyOn)return;e.stopPropagation();
  if(c.dataset.layer){const L=LCODE[c.dataset.layer];showStudies(c.dataset.layer+'에 개입한 연구',S.filter(s=>s[2].split(' ').includes(L)))}
@@ -612,7 +612,7 @@ const STUDY_INFO=`<div class="m" style="margin-bottom:6px;color:#B45CFF">Studies
 <details class="crit"><summary>정렬 기준</summary>
 <p>게재처 단계 순으로 정렬한다. 같은 단계 안에서는 IF가 높은 순, 실제 사용자가 써 보고 평가한 연구 먼저, 최신 연도 순이다.</p>
 <table class="am"><tr><th>단계</th><th>해당 게재처</th></tr>
-<tr><td>1 SCI·SSCI</td><td>SCIE·SSCI 등재 저널 (이번 목록은 모두 Q1)</td></tr>
+<tr><td>1 SCIE·SSCI</td><td>SCIE 또는 SSCI 등재 저널 (이번 목록은 모두 Q1). 목록에는 논문마다 실제 색인을 표시</td></tr>
 <tr><td>2 ICORE A*</td><td>CHI, UIST, ACL, EMNLP, NeurIPS, ICML</td></tr>
 <tr><td>3 ICORE A</td><td>IUI, ICER, AIED, CIKM, EACL</td></tr>
 <tr><td>4 A* Findings</td><td>ACL·EMNLP Findings (본 학회 심사를 거쳤지만 본 학회 논문은 아님)</td></tr>
