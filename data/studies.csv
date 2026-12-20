@@ -1,5 +1,5 @@
 ﻿순서,게재처 단계,제목,저자·연도,연도,게재처,색인·분위·IF 또는 학술대회 등급,개입한 레이어,하위 단계,개입 내용,평가 방식,주제,링크
-1,1 SCIE·SSCI (SSCI),Learner Agency in Collaborative Writing,BJET 2025,2025,British Journal of Educational Technology,SSCI Q1 · IF 13.0,Interface,,GPT 작문 도구에 논증 개요와 유사도 보기 추가,사람이 써 보고 평가,직결,https://doi.org/10.1111/bjet.70015
+1,1 SCIE·SSCI (SSCI),Learner Agency in Collaborative Writing,Kim 외 2025,2025,British Journal of Educational Technology,SSCI Q1 · IF 13.0,Interface,,GPT 작문 도구에 논증 개요와 유사도 보기 추가,사람이 써 보고 평가,직결,https://doi.org/10.1111/bjet.70015
 2,1 SCIE·SSCI (SSCI),Counter-Arguments in Discussion Summaries,IPM 2025,2025,Information Processing & Management,SSCI Q1 · IF 8.1,Interface · System Prompt,,토론 요약 뒤에 반론을 덧붙임,사람이 써 보고 평가,직결,https://doi.org/10.1016/j.ipm.2025.104258
 3,1 SCIE·SSCI (SCIE),Tailor-Mind,IEEE VIS 2024,2024,IEEE TVCG,SCIE Q1 · IF 6.8,Training · Interface,,자기조절학습을 돕도록 파인튜닝한 LLM을 시각화 학습 시스템에 결합,사람이 써 보고 평가,인접,https://doi.org/10.1109/tvcg.2024.3456145
 4,1 SCIE·SSCI (SCIE),Designing Cognitive Friction with Concept Suppression,HCI 저널 2026,2026,Human-Computer Interaction,SCIE Q1 · IF 5.8,Training,edit,가중치 수준 개념 억제(unlearning)로 사용자가 개념을 스스로 만들게 함,사람이 써 보고 평가,직결,https://doi.org/10.1080/07370024.2026.2708617

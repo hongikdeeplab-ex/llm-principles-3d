@@ -1,4 +1,4 @@
-// 열: [0 제목, 1 저자·연도, 2 바꾼 겹, 3 바꾼 것, 4 평가 방식, 5 하위 단계, 6 DOI, 7 게재처, 8 연도, 9 게재처 지표, 10 게재처 점수 0~3, 11 주제 직결 1|2]
+// 열: [0 제목, 1 저자·연도, 2 바꾼 겹, 3 바꾼 것, 4 평가 방식, 5 하위 단계, 6 DOI, 7 게재처, 8 연도, 9 게재처 지표, 10 게재처 점수 0~3, 11 주제 직결 1|2, 12 논문 리더 주소(있을 때)]
 // 지표 기준: 저널은 JCR 2025(2026년 6월 발표) JIF·분위, 학술대회는 ICORE2026 등급. 2026-12-20 확인
 export const S=[
 ["SocraticLM", "Liu 외 2024", "T", "GPT-4 다중 에이전트로 만든 소크라테스식 대화 3.5만 건으로 6B 모델 파인튜닝", "sim", null, "10.52202/079017-2721", "NeurIPS", 2024, "ICORE A*", 3, 1],
@@ -50,7 +50,7 @@ export const S=[
 ["Counter-Arguments in Discussion Summaries", "IPM 2025", "U P", "토론 요약 뒤에 반론을 덧붙임", "yes", null, "10.1016/j.ipm.2025.104258", "Information Processing & Management", 2025, "SSCI Q1 · IF 8.1", 3, 2],
 ["Metacognitive Prompts in GenAI Search", "ASIS&T 2025", "U", "생성형 AI 검색 중 멈추고 돌아보게 하는 메타인지 질문", "yes", null, "10.1002/pra2.1287", "Proc. ASIS&T", 2025, "학술대회 프로시딩 · 등급 없음", 1, 2],
 ["Varied Scaffolding Levels in Co-writing", "Dhillon 외 2024", "U P", "도움 없음·다음 문장·다음 문단 제안 수준 비교", "yes", null, "10.1145/3613904.3642134", "CHI", 2024, "ICORE A*", 3, 1],
-["Learner Agency in Collaborative Writing", "BJET 2025", "U", "GPT 작문 도구에 논증 개요와 유사도 보기 추가", "yes", null, "10.1111/bjet.70015", "British Journal of Educational Technology", 2025, "SSCI Q1 · IF 13.0", 3, 2],
+["Learner Agency in Collaborative Writing", "Kim 외 2025", "U", "GPT 작문 도구에 논증 개요와 유사도 보기 추가", "yes", null, "10.1111/bjet.70015", "British Journal of Educational Technology", 2025, "SSCI Q1 · IF 13.0", 3, 2, "https://claude.ai/artifact/T34MvaSrG1vySaiFGRjq1K"],
 ["SYNthia", "2025", "U", "사용자가 자연어로 단어 제안을 조정", "yes", null, "10.1145/3698061.3734401", "Creativity & Cognition", 2025, "ICORE B", 1, 1],
 ["Cognitive Forcing Functions in AI-Assisted Writing", "arXiv 2026", "U", "AI 실행 계획 검토 때 가정 점검·가정 질문을 강제", "yes", null, "10.48550/arxiv.2601.18033", "arXiv", 2026, "프리프린트(심사 전)", 0, 2],
 ["Three LLM Support Configurations", "CHB: Artificial Humans 2026", "U P", "LLM 없음·정답 제한 피드백·무제한 대화 비교", "yes", null, "10.1016/j.chbah.2026.100421", "Computers in Human Behavior: Artificial Humans", 2026, "JIF 없음 (2023 창간)", 1, 1],
